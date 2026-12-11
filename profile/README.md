@@ -18,6 +18,8 @@
 
 BillionVerify checks whether an email address can receive mail before you send to it, so bounces and fake sign-ups stay out of your lists.
 
+To try it without an account, the free [BillionVerify Email Checker](https://billionverify.com/email-checker) checks lists of up to 1,000 addresses: it tests format, domain mail records, disposable domains and role names. No sign-up or credit card needed.
+
 - **Real-time verification** for a single address, built into sign-up and checkout forms. [Learn more](https://billionverify.com/email-verification)
 - **Bulk verification and list cleaning** for CSV files and existing lists. [Learn more](https://billionverify.com/bulk-email-verification)
 - **Risk signals** beyond valid / invalid: [catch-all domains](https://billionverify.com/catch-all-verifier), [disposable addresses](https://billionverify.com/disposable-email-detection) and [role accounts](https://billionverify.com/role-account-detection).
@@ -65,5 +67,6 @@ SDK docs: [billionverify.github.io](https://billionverify.github.io)
 ## Support
 
 - Email: [support@billionverify.com](mailto:support@billionverify.com)
+- Free email checker: [BillionVerify Email Checker](https://billionverify.com/email-checker), to check if an email address is valid
 - Documentation: [billionverify.com/docs](https://billionverify.com/docs)
 - Guides: [Email Marketing Bible](https://billionverify.com/email-marketing-bible) and the [blog](https://billionverify.com/blog)
