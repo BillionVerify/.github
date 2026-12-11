@@ -8,7 +8,7 @@
 
 **Email verification for sign-up forms, CRMs and outbound lists.**
 
-[Website](https://billionverify.com) • [Quick start](https://billionverify.com/docs/quickstart) • [API reference](https://billionverify.com/docs/api-reference) • [Integrations](https://billionverify.com/docs/integration-guides)
+[Website](https://billionverify.com) • [Quick start](https://billionverify.com/docs/quickstart) • [API reference](https://billionverify.com/docs/api-reference) • [Integrations](https://billionverify.com/integrations)
 
 </div>
 
@@ -20,9 +20,9 @@ BillionVerify checks whether an email address can receive mail before you send t
 
 To try it without an account, the free [BillionVerify Email Checker](https://billionverify.com/email-checker) checks lists of up to 1,000 addresses: it tests format, domain mail records, disposable domains and role names. No sign-up or credit card needed.
 
-- **Real-time verification** for a single address, built into sign-up and checkout forms. [Learn more](https://billionverify.com/email-verification)
+- **Real-time verification** for a single address, built into sign-up and checkout forms. [Learn more](https://billionverify.com/email-verification-api)
 - **Bulk verification and list cleaning** for CSV files and existing lists. [Learn more](https://billionverify.com/bulk-email-verification)
-- **Risk signals** beyond valid / invalid: [catch-all domains](https://billionverify.com/catch-all-verifier), [disposable addresses](https://billionverify.com/disposable-email-detection) and [role accounts](https://billionverify.com/role-account-detection).
+- **Risk signals** beyond valid / invalid: [catch-all domains](https://billionverify.com/catch-all-verifier), [disposable addresses](https://billionverify.com/disposable-email-checker) and [role accounts](https://billionverify.com/email-checker).
 - **Free email tools** for SPF, DKIM, DMARC, MX and blacklist checks. [Browse the tools](https://billionverify.com/free-email-tools)
 
 ## Quick start
@@ -58,10 +58,10 @@ SDK docs: [billionverify.github.io](https://billionverify.github.io)
 
 ## Use it where you already work
 
-- **Forms and CMS**: [WordPress](https://billionverify.com/docs/integration-guides/cms-platforms/wordpress), [Google Forms](https://billionverify.com/docs/integration-guides/form-builders/google-forms), [Typeform](https://billionverify.com/docs/integration-guides/form-builders/typeform)
-- **E-commerce**: [Shopify](https://billionverify.com/docs/integration-guides/ecommerce/shopify), [WooCommerce](https://billionverify.com/docs/integration-guides/ecommerce/woocommerce)
-- **CRM and email marketing**: [HubSpot](https://billionverify.com/docs/integration-guides/marketing-crm/hubspot), [Mailchimp](https://billionverify.com/docs/integration-guides/marketing-crm/mailchimp)
-- **Automation**: [Zapier](https://billionverify.com/docs/integration-guides/automation/zapier)
+- **Sites and stores**: [Shopify](https://billionverify.com/integrations/shopify), [Wix](https://billionverify.com/integrations/wix), [WordPress plugin](https://github.com/BillionVerify/wordpress)
+- **Spreadsheets and work management**: [Google Sheets](https://billionverify.com/integrations/google-sheets), [monday.com](https://billionverify.com/integrations/monday)
+- **Email marketing**: [MailerLite](https://billionverify.com/integrations/mailerlite)
+- **Automation**: [n8n](https://billionverify.com/integrations/n8n), [Integrately](https://billionverify.com/integrations/integrately), and [all integrations](https://billionverify.com/integrations)
 - **AI agents**: [MCP server](https://billionverify.com/docs/ai-guides/mcp), [agent skills](https://billionverify.com/docs/ai-guides/agent-skills)
 
 ## Support
@@ -69,4 +69,4 @@ SDK docs: [billionverify.github.io](https://billionverify.github.io)
 - Email: [support@billionverify.com](mailto:support@billionverify.com)
 - Free email checker: [BillionVerify Email Checker](https://billionverify.com/email-checker), to check if an email address is valid
 - Documentation: [billionverify.com/docs](https://billionverify.com/docs)
-- Guides: [Email Marketing Bible](https://billionverify.com/email-marketing-bible) and the [blog](https://billionverify.com/blog)
+- Guides: the [BillionVerify blog](https://billionverify.com/blog)
